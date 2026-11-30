@@ -1,3 +1,7 @@
-[bandit]
-exclude: tests,venv,.venv,before
-skips: B101
+exclude_dirs:
+  - tests
+  - venv
+  - .venv
+  - before
+skips:
+  - B101
