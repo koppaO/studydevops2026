@@ -17,7 +17,7 @@
 - пароля в `app` нет, проверка через `HTTPException`
 - маршруты `/`, `/health`, `/cpu`, `/metrics`
 
-`.bandit` исключает `tests`, `venv` и `before`, скип B101. В методичке ключ назван `exclude_dirs`, bandit читает `exclude`. Образец этим файлом не сканирую: B101 тогда пропадёт. Для него отдельный `bandit-before.ini`.
+`.bandit` — yaml, который читает Bandit 1.7: `exclude_dirs` для `tests`, `venv` и `before`, скип B101. Образец этим файлом не сканирую, иначе assert пропадёт. Для него отдельный `bandit-before.ini`.
 
 Команды из корня лабы:
 
